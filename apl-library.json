@@ -1,0 +1,20 @@
+{
+  "name": "ip2location",
+  "package": "IP2Location",
+  "version": "1.0.0",
+  "title": "مكتبة ip2location — مكتبة IP2Location للغة APL للغة APL",
+  "description": "مكتبة IP2Location للغة APL. كلمات عربية للغة APL تلف حزمة IP2Location.",
+  "entry": "ip2location_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "IP2Location"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ip2location"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ip2location"
+}
