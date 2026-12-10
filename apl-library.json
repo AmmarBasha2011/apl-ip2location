@@ -3,7 +3,7 @@
  "package": "IP2Location",
  "version": "1.0.0",
  "title": "مكتبة ip2location للغة APL",
- "description": "مكتبة IP2Location للغة APL. كلمات عربية للغة APL تلف حزمة IP2Location.",
+ "description": "تحديد موقع عناوين IP جغرافيًا بأسماء عربية: فتح قاعدة البيانات وإغلاقها.",
  "entry": "ip2location_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
